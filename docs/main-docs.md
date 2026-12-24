@@ -1,4 +1,4 @@
-# Introduction
+# Documentation
 
 This API sends a "Hello, world!" message to your browser.
 
